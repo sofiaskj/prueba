@@ -1000,7 +1000,7 @@ function PaqueteScreen({ networkStatus, screening }: { networkStatus: NetworkSta
             { label: 'Edad Gestacional', value: '38 semanas' },
             { label: 'Establecimiento', value: screening.establecimiento },
             { label: 'Altitud', value: `${screening.altitud.toLocaleString('es-PE')} m.s.n.m.` },
-            { label: 'Hora Cribado', value: horaStr },
+            { label: 'Hora de Tamizaje', value: horaStr },
           ].map(({ label, value }) => (
             <div key={label} style={{ padding: '10px 12px', background: '#f8fafd', borderRadius: 10, border: '1px solid #e2e8f0' }}>
               <div style={{ fontSize: 10, fontWeight: 700, color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.06em', marginBottom: 2, fontFamily: 'Outfit, sans-serif' }}>{label}</div>
@@ -1464,7 +1464,7 @@ function SplashScreen({ onDone }: { onDone: () => void }) {
         <div style={{ fontFamily: 'Outfit, sans-serif', fontSize: 30, fontWeight: 800, color: '#ffffff', letterSpacing: '-0.02em' }}>CardioScreen</div>
       </div>
       <div className="splash-sub" style={{ fontFamily: 'Outfit, sans-serif', fontSize: 13, color: '#7bb8e8', marginBottom: 40, letterSpacing: '0.04em', textAlign: 'center', lineHeight: 1.5 }}>
-        Cribado de Oximetría Neonatal<br />
+        Tamizaje de Oximetría Neonatal<br />
         <span style={{ fontSize: 11, color: '#4a7fa8' }}>Perú · Zonas de Alta Altitud</span>
       </div>
 
